@@ -58,7 +58,7 @@
     "check:consumer": "tsc -p test/consumer/tsconfig.bundler.json && tsc -p test/consumer/tsconfig.nodenext.json"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "fast-check": "4.10.2",
     "oxlint": "1.93.0",
     "oxlint-tsgolint": "7.0.2006",
